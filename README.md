@@ -90,8 +90,31 @@ python -m monitor.main \
     --config config/lab.json \
     --out runs/demo_vertical
 ```
-
 Use a new output directory for each analysis run.
+
+## Unit testing:
+    
+    python3 -m unittest discover -s tests -v
+
+## Wireshark:
+    
+    wireshark data/scenarios/01_vertical.pcap
+
+## SQLite Database Inspection
+
+```bash
+sqlite3 -readonly runs/demo_vertical/security.db
+```
+
+Run the following commands inside the SQLite prompt:
+
+```sql
+.tables
+.headers on
+.mode column
+SELECT rule_id, severity FROM security_alerts;
+.quit
+```
 
 ## View Results
 
