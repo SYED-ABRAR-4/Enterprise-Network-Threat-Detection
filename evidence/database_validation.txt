@@ -1,0 +1,12 @@
+00_benign
+ok
+01_vertical
+ok
+02_horizontal
+ok
+03_dns
+ok
+04_outbound
+ok
+05_beacon_inbound
+ok

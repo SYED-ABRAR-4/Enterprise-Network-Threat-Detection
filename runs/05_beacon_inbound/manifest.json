@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-17T22:30:39.289138+00:00",
+  "files": [
+    {
+      "path": "config/lab.json",
+      "sha256": "41d44634225ac48d1ddd67093f7ec5120cfe45bc721acfde635abc87daec152c"
+    },
+    {
+      "path": "data/zeek/05_beacon_inbound/conn.log",
+      "sha256": "e4835a474dd412818229b341609fbfc9e26e66045aabb226506163b075d9700c"
+    },
+    {
+      "path": "data/scenarios/05_beacon_inbound.pcap",
+      "sha256": "b0c4468ebcb64c046e65ad86a79b276e156d9faa695f4790e0ceb462ca40dc59"
+    }
+  ]
+}

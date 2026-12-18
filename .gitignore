@@ -1,0 +1,13 @@
+cat > .gitignore <<'EOF'
+__pycache__/
+*.pyc
+.venv/
+/data/reproduction_01/
+/data/demo_reproduction/
+/runs/reproduction_01/
+/runs/final_test/
+/runs/report_test/
+/runs/storage_test/
+/runs/demo_vertical/
+/data/zeek/demo_vertical/
+EOF

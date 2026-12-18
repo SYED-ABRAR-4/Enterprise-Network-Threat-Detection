@@ -1,0 +1,16 @@
+00_benign unexpected: [] missed: []
+01_vertical unexpected: [] missed: []
+02_horizontal unexpected: [] missed: []
+03_dns unexpected: [] missed: []
+04_outbound unexpected: [] missed: []
+05_beacon_inbound unexpected: [] missed: []
+{
+  "unit": "rule presence per labeled capture",
+  "TP": 17,
+  "FP": 0,
+  "FN": 0,
+  "TN": 61,
+  "precision": 1.0,
+  "recall": 1.0,
+  "false_positive_rate": 0.0
+}

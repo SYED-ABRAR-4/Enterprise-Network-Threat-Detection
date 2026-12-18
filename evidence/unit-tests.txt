@@ -1,0 +1,13 @@
+test_bytes (test_monitor.TestMonitor.test_bytes) ... ok
+test_config (test_monitor.TestMonitor.test_config) ... ok
+test_database_and_reports (test_monitor.TestMonitor.test_database_and_reports) ... ok
+test_ip (test_monitor.TestMonitor.test_ip) ... ok
+test_lab_scenarios (test_monitor.TestMonitor.test_lab_scenarios) ... ok
+test_port (test_monitor.TestMonitor.test_port) ... ok
+test_sliding_window (test_monitor.TestMonitor.test_sliding_window) ... ok
+test_timestamp (test_monitor.TestMonitor.test_timestamp) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.026s
+
+OK

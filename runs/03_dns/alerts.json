@@ -1,0 +1,2101 @@
+[
+  {
+    "rule": "R04",
+    "name": "Excessive DNS queries",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000000.0,
+    "ts": 1700000049.0,
+    "observed": {
+      "count": 50,
+      "threshold": 50
+    },
+    "status": "New",
+    "event_ids": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100
+    ],
+    "alert_id": "INC-00001"
+  },
+  {
+    "rule": "R05",
+    "name": "NXDOMAIN burst",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000000.0,
+    "ts": 1700000009.0,
+    "observed": {
+      "nxdomain": 10,
+      "responses": 10,
+      "ratio": 1.0
+    },
+    "status": "New",
+    "event_ids": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "alert_id": "INC-00002"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000000.0,
+    "ts": 1700000000.0,
+    "observed": {
+      "domain": "synthetic-observation-00-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.197
+    },
+    "status": "New",
+    "event_ids": [
+      2
+    ],
+    "alert_id": "INC-00003"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000001.0,
+    "ts": 1700000001.0,
+    "observed": {
+      "domain": "synthetic-observation-01-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      4
+    ],
+    "alert_id": "INC-00004"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000002.0,
+    "ts": 1700000002.0,
+    "observed": {
+      "domain": "synthetic-observation-02-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      6
+    ],
+    "alert_id": "INC-00005"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000003.0,
+    "ts": 1700000003.0,
+    "observed": {
+      "domain": "synthetic-observation-03-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      8
+    ],
+    "alert_id": "INC-00006"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000004.0,
+    "ts": 1700000004.0,
+    "observed": {
+      "domain": "synthetic-observation-04-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      10
+    ],
+    "alert_id": "INC-00007"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000005.0,
+    "ts": 1700000005.0,
+    "observed": {
+      "domain": "synthetic-observation-05-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      12
+    ],
+    "alert_id": "INC-00008"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000006.0,
+    "ts": 1700000006.0,
+    "observed": {
+      "domain": "synthetic-observation-06-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      14
+    ],
+    "alert_id": "INC-00009"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000007.0,
+    "ts": 1700000007.0,
+    "observed": {
+      "domain": "synthetic-observation-07-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      16
+    ],
+    "alert_id": "INC-00010"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000008.0,
+    "ts": 1700000008.0,
+    "observed": {
+      "domain": "synthetic-observation-08-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      18
+    ],
+    "alert_id": "INC-00011"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000009.0,
+    "ts": 1700000009.0,
+    "observed": {
+      "domain": "synthetic-observation-09-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      20
+    ],
+    "alert_id": "INC-00012"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000010.0,
+    "ts": 1700000010.0,
+    "observed": {
+      "domain": "synthetic-observation-10-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      22
+    ],
+    "alert_id": "INC-00013"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000011.0,
+    "ts": 1700000011.0,
+    "observed": {
+      "domain": "synthetic-observation-11-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.197
+    },
+    "status": "New",
+    "event_ids": [
+      24
+    ],
+    "alert_id": "INC-00014"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000012.0,
+    "ts": 1700000012.0,
+    "observed": {
+      "domain": "synthetic-observation-12-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      26
+    ],
+    "alert_id": "INC-00015"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000013.0,
+    "ts": 1700000013.0,
+    "observed": {
+      "domain": "synthetic-observation-13-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      28
+    ],
+    "alert_id": "INC-00016"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000014.0,
+    "ts": 1700000014.0,
+    "observed": {
+      "domain": "synthetic-observation-14-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      30
+    ],
+    "alert_id": "INC-00017"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000015.0,
+    "ts": 1700000015.0,
+    "observed": {
+      "domain": "synthetic-observation-15-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      32
+    ],
+    "alert_id": "INC-00018"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000016.0,
+    "ts": 1700000016.0,
+    "observed": {
+      "domain": "synthetic-observation-16-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      34
+    ],
+    "alert_id": "INC-00019"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000017.0,
+    "ts": 1700000017.0,
+    "observed": {
+      "domain": "synthetic-observation-17-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      36
+    ],
+    "alert_id": "INC-00020"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000018.0,
+    "ts": 1700000018.0,
+    "observed": {
+      "domain": "synthetic-observation-18-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      38
+    ],
+    "alert_id": "INC-00021"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000019.0,
+    "ts": 1700000019.0,
+    "observed": {
+      "domain": "synthetic-observation-19-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      40
+    ],
+    "alert_id": "INC-00022"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000020.0,
+    "ts": 1700000020.0,
+    "observed": {
+      "domain": "synthetic-observation-20-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      42
+    ],
+    "alert_id": "INC-00023"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000021.0,
+    "ts": 1700000021.0,
+    "observed": {
+      "domain": "synthetic-observation-21-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      44
+    ],
+    "alert_id": "INC-00024"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000022.0,
+    "ts": 1700000022.0,
+    "observed": {
+      "domain": "synthetic-observation-22-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.197
+    },
+    "status": "New",
+    "event_ids": [
+      46
+    ],
+    "alert_id": "INC-00025"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000023.0,
+    "ts": 1700000023.0,
+    "observed": {
+      "domain": "synthetic-observation-23-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      48
+    ],
+    "alert_id": "INC-00026"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000024.0,
+    "ts": 1700000024.0,
+    "observed": {
+      "domain": "synthetic-observation-24-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      50
+    ],
+    "alert_id": "INC-00027"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000025.0,
+    "ts": 1700000025.0,
+    "observed": {
+      "domain": "synthetic-observation-25-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      52
+    ],
+    "alert_id": "INC-00028"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000026.0,
+    "ts": 1700000026.0,
+    "observed": {
+      "domain": "synthetic-observation-26-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      54
+    ],
+    "alert_id": "INC-00029"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000027.0,
+    "ts": 1700000027.0,
+    "observed": {
+      "domain": "synthetic-observation-27-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      56
+    ],
+    "alert_id": "INC-00030"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000028.0,
+    "ts": 1700000028.0,
+    "observed": {
+      "domain": "synthetic-observation-28-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      58
+    ],
+    "alert_id": "INC-00031"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000029.0,
+    "ts": 1700000029.0,
+    "observed": {
+      "domain": "synthetic-observation-29-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      60
+    ],
+    "alert_id": "INC-00032"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000030.0,
+    "ts": 1700000030.0,
+    "observed": {
+      "domain": "synthetic-observation-30-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      62
+    ],
+    "alert_id": "INC-00033"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000031.0,
+    "ts": 1700000031.0,
+    "observed": {
+      "domain": "synthetic-observation-31-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      64
+    ],
+    "alert_id": "INC-00034"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000032.0,
+    "ts": 1700000032.0,
+    "observed": {
+      "domain": "synthetic-observation-32-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      66
+    ],
+    "alert_id": "INC-00035"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000033.0,
+    "ts": 1700000033.0,
+    "observed": {
+      "domain": "synthetic-observation-33-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.197
+    },
+    "status": "New",
+    "event_ids": [
+      68
+    ],
+    "alert_id": "INC-00036"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000034.0,
+    "ts": 1700000034.0,
+    "observed": {
+      "domain": "synthetic-observation-34-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      70
+    ],
+    "alert_id": "INC-00037"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000035.0,
+    "ts": 1700000035.0,
+    "observed": {
+      "domain": "synthetic-observation-35-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      72
+    ],
+    "alert_id": "INC-00038"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000036.0,
+    "ts": 1700000036.0,
+    "observed": {
+      "domain": "synthetic-observation-36-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      74
+    ],
+    "alert_id": "INC-00039"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000037.0,
+    "ts": 1700000037.0,
+    "observed": {
+      "domain": "synthetic-observation-37-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      76
+    ],
+    "alert_id": "INC-00040"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000038.0,
+    "ts": 1700000038.0,
+    "observed": {
+      "domain": "synthetic-observation-38-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      78
+    ],
+    "alert_id": "INC-00041"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000039.0,
+    "ts": 1700000039.0,
+    "observed": {
+      "domain": "synthetic-observation-39-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      80
+    ],
+    "alert_id": "INC-00042"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000040.0,
+    "ts": 1700000040.0,
+    "observed": {
+      "domain": "synthetic-observation-40-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      82
+    ],
+    "alert_id": "INC-00043"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000041.0,
+    "ts": 1700000041.0,
+    "observed": {
+      "domain": "synthetic-observation-41-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      84
+    ],
+    "alert_id": "INC-00044"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000042.0,
+    "ts": 1700000042.0,
+    "observed": {
+      "domain": "synthetic-observation-42-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      86
+    ],
+    "alert_id": "INC-00045"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000043.0,
+    "ts": 1700000043.0,
+    "observed": {
+      "domain": "synthetic-observation-43-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      88
+    ],
+    "alert_id": "INC-00046"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000044.0,
+    "ts": 1700000044.0,
+    "observed": {
+      "domain": "synthetic-observation-44-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.197
+    },
+    "status": "New",
+    "event_ids": [
+      90
+    ],
+    "alert_id": "INC-00047"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000045.0,
+    "ts": 1700000045.0,
+    "observed": {
+      "domain": "synthetic-observation-45-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      92
+    ],
+    "alert_id": "INC-00048"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000046.0,
+    "ts": 1700000046.0,
+    "observed": {
+      "domain": "synthetic-observation-46-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      94
+    ],
+    "alert_id": "INC-00049"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000047.0,
+    "ts": 1700000047.0,
+    "observed": {
+      "domain": "synthetic-observation-47-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      96
+    ],
+    "alert_id": "INC-00050"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000048.0,
+    "ts": 1700000048.0,
+    "observed": {
+      "domain": "synthetic-observation-48-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      98
+    ],
+    "alert_id": "INC-00051"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000049.0,
+    "ts": 1700000049.0,
+    "observed": {
+      "domain": "synthetic-observation-49-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      100
+    ],
+    "alert_id": "INC-00052"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000050.0,
+    "ts": 1700000050.0,
+    "observed": {
+      "domain": "synthetic-observation-50-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      102
+    ],
+    "alert_id": "INC-00053"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000051.0,
+    "ts": 1700000051.0,
+    "observed": {
+      "domain": "synthetic-observation-51-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      104
+    ],
+    "alert_id": "INC-00054"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000052.0,
+    "ts": 1700000052.0,
+    "observed": {
+      "domain": "synthetic-observation-52-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      106
+    ],
+    "alert_id": "INC-00055"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000053.0,
+    "ts": 1700000053.0,
+    "observed": {
+      "domain": "synthetic-observation-53-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      108
+    ],
+    "alert_id": "INC-00056"
+  },
+  {
+    "rule": "R06",
+    "name": "Suspicious DNS label",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000054.0,
+    "ts": 1700000054.0,
+    "observed": {
+      "domain": "synthetic-observation-54-abcdefghijk.invalid",
+      "length": 36,
+      "entropy": 4.253
+    },
+    "status": "New",
+    "event_ids": [
+      110
+    ],
+    "alert_id": "INC-00057"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000000.0,
+    "ts": 1700000000.0,
+    "observed": {
+      "domain": "synthetic-observation-00-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      2
+    ],
+    "alert_id": "INC-00058"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000001.0,
+    "ts": 1700000001.0,
+    "observed": {
+      "domain": "synthetic-observation-01-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      4
+    ],
+    "alert_id": "INC-00059"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000002.0,
+    "ts": 1700000002.0,
+    "observed": {
+      "domain": "synthetic-observation-02-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      6
+    ],
+    "alert_id": "INC-00060"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000003.0,
+    "ts": 1700000003.0,
+    "observed": {
+      "domain": "synthetic-observation-03-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      8
+    ],
+    "alert_id": "INC-00061"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000004.0,
+    "ts": 1700000004.0,
+    "observed": {
+      "domain": "synthetic-observation-04-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      10
+    ],
+    "alert_id": "INC-00062"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000005.0,
+    "ts": 1700000005.0,
+    "observed": {
+      "domain": "synthetic-observation-05-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      12
+    ],
+    "alert_id": "INC-00063"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000006.0,
+    "ts": 1700000006.0,
+    "observed": {
+      "domain": "synthetic-observation-06-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      14
+    ],
+    "alert_id": "INC-00064"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000007.0,
+    "ts": 1700000007.0,
+    "observed": {
+      "domain": "synthetic-observation-07-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      16
+    ],
+    "alert_id": "INC-00065"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000008.0,
+    "ts": 1700000008.0,
+    "observed": {
+      "domain": "synthetic-observation-08-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      18
+    ],
+    "alert_id": "INC-00066"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000009.0,
+    "ts": 1700000009.0,
+    "observed": {
+      "domain": "synthetic-observation-09-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      20
+    ],
+    "alert_id": "INC-00067"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000010.0,
+    "ts": 1700000010.0,
+    "observed": {
+      "domain": "synthetic-observation-10-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      22
+    ],
+    "alert_id": "INC-00068"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000011.0,
+    "ts": 1700000011.0,
+    "observed": {
+      "domain": "synthetic-observation-11-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      24
+    ],
+    "alert_id": "INC-00069"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000012.0,
+    "ts": 1700000012.0,
+    "observed": {
+      "domain": "synthetic-observation-12-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      26
+    ],
+    "alert_id": "INC-00070"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000013.0,
+    "ts": 1700000013.0,
+    "observed": {
+      "domain": "synthetic-observation-13-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      28
+    ],
+    "alert_id": "INC-00071"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000014.0,
+    "ts": 1700000014.0,
+    "observed": {
+      "domain": "synthetic-observation-14-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      30
+    ],
+    "alert_id": "INC-00072"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000015.0,
+    "ts": 1700000015.0,
+    "observed": {
+      "domain": "synthetic-observation-15-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      32
+    ],
+    "alert_id": "INC-00073"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000016.0,
+    "ts": 1700000016.0,
+    "observed": {
+      "domain": "synthetic-observation-16-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      34
+    ],
+    "alert_id": "INC-00074"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000017.0,
+    "ts": 1700000017.0,
+    "observed": {
+      "domain": "synthetic-observation-17-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      36
+    ],
+    "alert_id": "INC-00075"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000018.0,
+    "ts": 1700000018.0,
+    "observed": {
+      "domain": "synthetic-observation-18-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      38
+    ],
+    "alert_id": "INC-00076"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000019.0,
+    "ts": 1700000019.0,
+    "observed": {
+      "domain": "synthetic-observation-19-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      40
+    ],
+    "alert_id": "INC-00077"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000020.0,
+    "ts": 1700000020.0,
+    "observed": {
+      "domain": "synthetic-observation-20-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      42
+    ],
+    "alert_id": "INC-00078"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000021.0,
+    "ts": 1700000021.0,
+    "observed": {
+      "domain": "synthetic-observation-21-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      44
+    ],
+    "alert_id": "INC-00079"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000022.0,
+    "ts": 1700000022.0,
+    "observed": {
+      "domain": "synthetic-observation-22-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      46
+    ],
+    "alert_id": "INC-00080"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000023.0,
+    "ts": 1700000023.0,
+    "observed": {
+      "domain": "synthetic-observation-23-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      48
+    ],
+    "alert_id": "INC-00081"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000024.0,
+    "ts": 1700000024.0,
+    "observed": {
+      "domain": "synthetic-observation-24-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      50
+    ],
+    "alert_id": "INC-00082"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000025.0,
+    "ts": 1700000025.0,
+    "observed": {
+      "domain": "synthetic-observation-25-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      52
+    ],
+    "alert_id": "INC-00083"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000026.0,
+    "ts": 1700000026.0,
+    "observed": {
+      "domain": "synthetic-observation-26-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      54
+    ],
+    "alert_id": "INC-00084"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000027.0,
+    "ts": 1700000027.0,
+    "observed": {
+      "domain": "synthetic-observation-27-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      56
+    ],
+    "alert_id": "INC-00085"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000028.0,
+    "ts": 1700000028.0,
+    "observed": {
+      "domain": "synthetic-observation-28-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      58
+    ],
+    "alert_id": "INC-00086"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000029.0,
+    "ts": 1700000029.0,
+    "observed": {
+      "domain": "synthetic-observation-29-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      60
+    ],
+    "alert_id": "INC-00087"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000030.0,
+    "ts": 1700000030.0,
+    "observed": {
+      "domain": "synthetic-observation-30-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      62
+    ],
+    "alert_id": "INC-00088"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000031.0,
+    "ts": 1700000031.0,
+    "observed": {
+      "domain": "synthetic-observation-31-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      64
+    ],
+    "alert_id": "INC-00089"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000032.0,
+    "ts": 1700000032.0,
+    "observed": {
+      "domain": "synthetic-observation-32-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      66
+    ],
+    "alert_id": "INC-00090"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000033.0,
+    "ts": 1700000033.0,
+    "observed": {
+      "domain": "synthetic-observation-33-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      68
+    ],
+    "alert_id": "INC-00091"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000034.0,
+    "ts": 1700000034.0,
+    "observed": {
+      "domain": "synthetic-observation-34-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      70
+    ],
+    "alert_id": "INC-00092"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000035.0,
+    "ts": 1700000035.0,
+    "observed": {
+      "domain": "synthetic-observation-35-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      72
+    ],
+    "alert_id": "INC-00093"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000036.0,
+    "ts": 1700000036.0,
+    "observed": {
+      "domain": "synthetic-observation-36-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      74
+    ],
+    "alert_id": "INC-00094"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000037.0,
+    "ts": 1700000037.0,
+    "observed": {
+      "domain": "synthetic-observation-37-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      76
+    ],
+    "alert_id": "INC-00095"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000038.0,
+    "ts": 1700000038.0,
+    "observed": {
+      "domain": "synthetic-observation-38-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      78
+    ],
+    "alert_id": "INC-00096"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000039.0,
+    "ts": 1700000039.0,
+    "observed": {
+      "domain": "synthetic-observation-39-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      80
+    ],
+    "alert_id": "INC-00097"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000040.0,
+    "ts": 1700000040.0,
+    "observed": {
+      "domain": "synthetic-observation-40-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      82
+    ],
+    "alert_id": "INC-00098"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000041.0,
+    "ts": 1700000041.0,
+    "observed": {
+      "domain": "synthetic-observation-41-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      84
+    ],
+    "alert_id": "INC-00099"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000042.0,
+    "ts": 1700000042.0,
+    "observed": {
+      "domain": "synthetic-observation-42-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      86
+    ],
+    "alert_id": "INC-00100"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000043.0,
+    "ts": 1700000043.0,
+    "observed": {
+      "domain": "synthetic-observation-43-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      88
+    ],
+    "alert_id": "INC-00101"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000044.0,
+    "ts": 1700000044.0,
+    "observed": {
+      "domain": "synthetic-observation-44-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      90
+    ],
+    "alert_id": "INC-00102"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000045.0,
+    "ts": 1700000045.0,
+    "observed": {
+      "domain": "synthetic-observation-45-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      92
+    ],
+    "alert_id": "INC-00103"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000046.0,
+    "ts": 1700000046.0,
+    "observed": {
+      "domain": "synthetic-observation-46-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      94
+    ],
+    "alert_id": "INC-00104"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000047.0,
+    "ts": 1700000047.0,
+    "observed": {
+      "domain": "synthetic-observation-47-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      96
+    ],
+    "alert_id": "INC-00105"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000048.0,
+    "ts": 1700000048.0,
+    "observed": {
+      "domain": "synthetic-observation-48-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      98
+    ],
+    "alert_id": "INC-00106"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000049.0,
+    "ts": 1700000049.0,
+    "observed": {
+      "domain": "synthetic-observation-49-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      100
+    ],
+    "alert_id": "INC-00107"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000050.0,
+    "ts": 1700000050.0,
+    "observed": {
+      "domain": "synthetic-observation-50-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      102
+    ],
+    "alert_id": "INC-00108"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000051.0,
+    "ts": 1700000051.0,
+    "observed": {
+      "domain": "synthetic-observation-51-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      104
+    ],
+    "alert_id": "INC-00109"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000052.0,
+    "ts": 1700000052.0,
+    "observed": {
+      "domain": "synthetic-observation-52-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      106
+    ],
+    "alert_id": "INC-00110"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000053.0,
+    "ts": 1700000053.0,
+    "observed": {
+      "domain": "synthetic-observation-53-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      108
+    ],
+    "alert_id": "INC-00111"
+  },
+  {
+    "rule": "R07",
+    "name": "Unknown domain",
+    "severity": "Low",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000054.0,
+    "ts": 1700000054.0,
+    "observed": {
+      "domain": "synthetic-observation-54-abcdefghijk.invalid"
+    },
+    "status": "New",
+    "event_ids": [
+      110
+    ],
+    "alert_id": "INC-00112"
+  },
+  {
+    "rule": "R13",
+    "name": "Cross-rule correlation",
+    "severity": "High",
+    "src": "192.0.2.10",
+    "dst": "192.0.2.20",
+    "start": 1700000000.0,
+    "ts": 1700000000.0,
+    "event_ids": [
+      2
+    ],
+    "observed": {
+      "rules": [
+        "R06",
+        "R07"
+      ],
+      "linked_alert_ids": [
+        "INC-00003",
+        "INC-00058"
+      ]
+    },
+    "status": "New",
+    "alert_id": "INC-00113"
+  }
+]

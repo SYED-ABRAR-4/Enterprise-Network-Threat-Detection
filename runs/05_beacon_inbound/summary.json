@@ -1,0 +1,11 @@
+{
+  "events": 11,
+  "alerts": 4,
+  "rules": {
+    "R08": 1,
+    "R11": 1,
+    "R12": 1,
+    "R13": 1
+  },
+  "rejected_rows": 0
+}

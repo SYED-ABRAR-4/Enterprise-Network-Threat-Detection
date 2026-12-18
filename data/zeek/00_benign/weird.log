@@ -1,0 +1,1 @@
+{"ts":1700000005.0,"uid":"ClOZOV20JD7a6m7kG9","id.orig_h":"192.0.2.10","id.orig_p":45000,"id.resp_h":"198.51.100.20","id.resp_p":443,"name":"QUIC_spurious_short_header_packet_threshold_crossed","addl":"1","notice":false,"peer":"zeek"}

@@ -1,0 +1,99 @@
+[
+  {
+    "rule": "R08",
+    "name": "Unusual outbound port",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "198.51.100.20",
+    "start": 1700000000.0,
+    "ts": 1700000040.0,
+    "observed": {
+      "count": 3,
+      "threshold": 3
+    },
+    "status": "New",
+    "event_ids": [
+      1,
+      2,
+      4
+    ],
+    "alert_id": "INC-00001"
+  },
+  {
+    "rule": "R11",
+    "name": "Periodic outbound connections",
+    "severity": "Medium",
+    "src": "192.0.2.10",
+    "dst": "198.51.100.20",
+    "start": 1700000000.0,
+    "ts": 1700000140.0,
+    "observed": {
+      "mean_gap": 20.0,
+      "cv": 0.0,
+      "connections": 8
+    },
+    "status": "New",
+    "event_ids": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "alert_id": "INC-00002"
+  },
+  {
+    "rule": "R12",
+    "name": "Unexpected inbound connections",
+    "severity": "High",
+    "src": "198.51.100.30",
+    "dst": "192.0.2.20",
+    "start": 1700000040.0,
+    "ts": 1700000042.0,
+    "observed": {
+      "count": 3,
+      "threshold": 3
+    },
+    "status": "New",
+    "event_ids": [
+      3,
+      5,
+      6
+    ],
+    "alert_id": "INC-00003"
+  },
+  {
+    "rule": "R13",
+    "name": "Cross-rule correlation",
+    "severity": "High",
+    "src": "192.0.2.10",
+    "dst": "198.51.100.20",
+    "start": 1700000000.0,
+    "ts": 1700000140.0,
+    "event_ids": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "observed": {
+      "rules": [
+        "R08",
+        "R11"
+      ],
+      "linked_alert_ids": [
+        "INC-00001",
+        "INC-00002"
+      ]
+    },
+    "status": "New",
+    "alert_id": "INC-00004"
+  }
+]
